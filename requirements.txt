@@ -2,7 +2,7 @@
 vllm==0.30.0
 torch==2.13.0
 torchvision==0.28.0
-transformers==5.13.1
+transformers==5.25.0
 
 # agent framework, versions confirmed in the Colab run
 langchain==1.4.3
